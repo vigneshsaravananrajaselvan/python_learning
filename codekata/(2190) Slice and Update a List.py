@@ -1,0 +1,8 @@
+nums = list(map(int, input().split()))
+x = int(input())
+print(nums[:3])
+print(nums[-3:])
+print(nums[::2])
+nums.append(x)
+nums.sort()
+print(nums)
